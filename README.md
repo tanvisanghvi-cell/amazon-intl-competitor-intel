@@ -1,0 +1,1 @@
+# amazon-intl-competitor-intel
